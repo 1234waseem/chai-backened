@@ -1,0 +1,12 @@
+{
+  "name": "day-seven",
+  "version": "1.0.0",
+  "description": "how to setup professional backend project",
+  "license": "ISC",
+  "author": "waseem",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
